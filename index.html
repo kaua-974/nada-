@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Resumo CSS</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #f5f5f5;
+      color: #222;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    section {
+      background: #fff;
+      padding: 15px 20px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+      color: #333;
+    }
+    code {
+      background: #eee;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+    pre {
+      background: #222;
+      color: #0f0;
+      padding: 10px;
+      border-radius: 6px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Resumo CSS - Regras Básicas</h1>
+
+  <section>
+    <h2>1. Regra da Cascata</h2>
+    <p>Ordem: <b>importância</b> → <b>especificidade</b> → <b>último código vence</b>.</p>
+  </section>
+
+  <section>
+    <h2>2. Especificidade</h2>
+    <ul>
+      <li><b>Tag</b>: menor peso</li>
+      <li><b>Classe</b>: médio</li>
+      <li><b>ID</b>: maior peso</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Combinação de seletores</h2>
+    <ul>
+      <li><code>.primeiro h1</code> → qualquer h1 dentro de .primeiro</li>
+      <li><code>.primeira > h1</code> → apenas filhos diretos</li>
+      <li><code>.primeira h1 + h1</code> → h1 logo após outro h1</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Pseudo-classes</h2>
+    <ul>
+      <li><code>:first-child</code> → primeiro filho</li>
+      <li><code>:last-child</code> → último filho</li>
+      <li><code>:nth-child(n)</code> → filho posição n</li>
+      <li><code>:nth-of-type(n)</code> → n-ésimo do mesmo tipo</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. Display inline vs block</h2>
+    <p><b>Inline:</b> ocupa só o conteúdo, não aceita width/height.</p>
+    <p><b>Block:</b> ocupa a linha inteira, aceita width/height e todas margens.</p>
+  </section>
+
+  <section>
+    <h2>6. Padrão Inline e Block</h2>
+    <p><b>Inline:</b> a, span, strong, em</p>
+    <p><b>Block:</b> div, p, h1-h6, section</p>
+  </section>
+
+  <section>
+    <h2>7. Margin, Padding e Border</h2>
+    <p><b>Margin:</b> espaço externo | <b>Padding:</b> espaço interno | <b>Border:</b> contorno</p>
+    <p><b>Shorthand:</b></p>
+    <ul>
+      <li>1 valor = todos lados</li>
+      <li>2 valores = vertical | horizontal</li>
+      <li>3 valores = top | horizontal | bottom</li>
+      <li>4 valores = top | right | bottom | left</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. Box-sizing</h2>
+    <p><code>box-sizing: border-box;</code> → largura inclui padding + border.</p>
+    <pre>
+* {
+  box-sizing: border-box;
+}
+    </pre>
+  </section>
+</body>
+</html>
